@@ -1,11 +1,11 @@
 {
-  "name": "@vork/core",
+  "name": "@telosia/core",
   "version": "1.0.0",
   "description": "纯计算库：JSON、Base64、JWT、哈希、时间、UUID，以及 YAML、SQL、加密、网络等常用算法。",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/skyiimaple/vork-core.git"
+    "url": "git+https://github.com/skyiimaple/telosia-core.git"
   },
   "type": "module",
   "sideEffects": false,

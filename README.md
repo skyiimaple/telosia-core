@@ -1,13 +1,13 @@
-# @vork/core
+# @telosia/core
 
 Pure TypeScript ESM utilities for Node.js 22 or newer and modern browsers. The root entry exports the lightweight canonical APIs and does not import optional parser libraries. Heavier algorithms are available from named subpaths and declare their own runtime dependencies. Hashing and UUID generation use Web Crypto, which generally requires HTTPS or localhost in browsers.
 
-Install with `pnpm add @vork/core` (or your preferred package manager). Import from the root or from a named subpath:
+Install with `pnpm add @telosia/core` (or your preferred package manager). Import from the root or from a named subpath:
 
 ```ts
-import { formatJson, generateUuidV4 } from '@vork/core'
-import { formatSql } from '@vork/core/sql'
-import { encodeBase64Utf8 } from '@vork/core/base64'
+import { formatJson, generateUuidV4 } from '@telosia/core'
+import { formatSql } from '@telosia/core/sql'
+import { encodeBase64Utf8 } from '@telosia/core/base64'
 
 console.log(encodeBase64Utf8('你好')) // 5L2g5aW9
 
@@ -24,10 +24,10 @@ if (sql.ok) console.log(sql.value)
 
 ## Result and errors
 
-Operations that can fail return `Result<T, ToolError>` (or a promise of one). Check `ok` before reading `value` or `error`. Errors have a stable `code` and a human-readable `message`; use `code` for program logic. `ok(value)` and `err(code, message)` are exported from the root and `@vork/core/result`.
+Operations that can fail return `Result<T, ToolError>` (or a promise of one). Check `ok` before reading `value` or `error`. Errors have a stable `code` and a human-readable `message`; use `code` for program logic. `ok(value)` and `err(code, message)` are exported from the root and `@telosia/core/result`.
 
 ```ts
-import { decodeBase64Utf8 } from '@vork/core/base64'
+import { decodeBase64Utf8 } from '@telosia/core/base64'
 
 const result = decodeBase64Utf8('not base64!')
 if (!result.ok && result.error.code === 'INVALID_BASE64') {
